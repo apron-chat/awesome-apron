@@ -46,6 +46,7 @@
 - [Ladle](https://github.com/iammatthias/ladle) - Native iOS client in SwiftUI for several servers at once, with a reusable `ApronKit` package.
 - [stupid social](https://github.com/stephancill/stupid-social) - iOS inbox that brings Apron chats together with Telegram, Bluesky, and other networks.
 - [whisk](https://github.com/stevedylandev/whisk) - Terminal client in Go that stays connected to several servers at once (WIP).
+- [Apron Client Factory](https://github.com/smithersai/apron-client-factory) - Agent skill that builds a native macOS client in Swift or Rust to your specification.
 
 ## Bots
 
@@ -68,7 +69,6 @@
 ## Tools
 
 - [link.apron.chat](https://github.com/apron-chat/link.apron.chat) - Client-agnostic links to servers, rooms, and messages that open in any registered app.
-- [Apron Client Factory](https://github.com/smithersai/apron-client-factory) - Agent skill that builds a native macOS client in Swift or Rust to your specification.
 - [scene.apron.chat](https://github.com/apron-chat/scene.apron.chat) - Serves chat archives as read-only servers, for reading, client testing, and screenshots.
 - [terminal.apron.chat](https://github.com/apron-chat/terminal.apron.chat) - Stand-alone viewer for live terminal embeds, to open in a browser or an iframe.
 
