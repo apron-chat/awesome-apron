@@ -44,7 +44,7 @@
 - [SideTable](https://github.com/vrypan/SideTable) - Native macOS client with threads, Markdown, inline images, and file sharing.
 - [Ladle](https://github.com/iammatthias/ladle) - Native iOS client in SwiftUI for several servers at once, with a reusable `ApronKit` package.
 - [stupid social](https://github.com/stephancill/stupid-social) - iOS inbox that brings Apron chats together with Telegram, Bluesky, and other networks.
-- [whisk](https://github.com/stevedylandev/whisk) - Terminal client in Go that stays connected to several servers at once (WIP).
+- [whisk](https://github.com/stevedylandev/whisk) - Terminal client in Go that stays connected to several servers at once.
 - [Apron Client Factory](https://github.com/smithersai/apron-client-factory) - Agent skill that builds a native macOS client in Swift or Rust to your specification.
 - [(Example) aproncli](https://github.com/apron-chat/apron-server-go/tree/main/examples/aproncli) - Command-line client that posts, follows history, and exports rooms as an archive.
 
