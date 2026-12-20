@@ -46,6 +46,7 @@
 - [stupid social](https://github.com/stephancill/stupid-social) - Only the best parts of social (iOS, one inbox for Apron, Telegram, X, Instagram, Bluesky, and Spotify chats).
 - [whisk](https://github.com/stevedylandev/whisk) - A TUI client for apron.chat (multi-server, rooms, history, edits, reactions, uploads, commands).
 - [Apron Client Factory](https://github.com/smithersai/apron-client-factory) - Generate native Swift and Rust Apron chat clients with a local agent skill and Smithers (macOS, editable brief, offline-verified builds).
+- [apron-tui](https://github.com/laraande/apron-tui) - A terminal client for the Apron chat protocol, written in Go (for terminal multiplexers on headless machines, passkey sign-in, live tail, capability check).
 - (Example) [aproncli](https://github.com/apron-chat/apron-server-go/tree/main/examples/aproncli) - Command-line client (post, list and join rooms, follow history, export archives, raw requests).
 
 ## Bots
