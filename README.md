@@ -33,6 +33,10 @@
 - [Minimal Python server](https://github.com/shazow/apron/tree/main/servers/python-minimal) - Single file, for trusted clients.
 - [Minimal Bun server](https://github.com/shazow/apron/blob/main/servers/js-minimal/apron-server.js) - Single file with one room and in-memory history, and no dependencies.
 - [Gingersnaps](https://github.com/countessellis/gingersnaps) - Rust server in the spirit of BBSs, newsgroups, and forums, with history and edits so far.
+- [apron-server-turnkey](https://github.com/vrypan/apron-server-turnkey) - One executable for macOS and Linux that bundles aprond, Apron Web, SQLite, and automatic HTTPS.
+- [iammatthias/apron-server-rust](https://github.com/iammatthias/apron-server-rust) - Rust server that follows the Cloudflare server's behavior, with no async runtime.
+- [jerlendds/apron-server-rust](https://github.com/jerlendds/apron-server-rust) - Rust server aiming at every capability, with its state in Turso; a work in progress.
+- [Space Galley](https://github.com/gunboatsss/space-galley) - Server on SpacetimeDB with a Svelte web client, on Bun or Cloudflare Workers.
 
 ## Clients
 
@@ -47,6 +51,9 @@
 
 - [apron-pr-bot](https://github.com/apron-chat/apron-pr-bot) - GitHub Action that announces merged pull requests in a room and reacts once they deploy.
 - [Assistant](https://github.com/apron-chat/apron-server-go/tree/main/examples/assistant) - Answers its mentions by streaming a reply from a command, such as a local model.
+- [Publicist Bot](https://github.com/apron-chat/apron-pub-bot) - Publishes messages picked by reaction as an RSS feed, and posts other feeds into rooms.
+- [cassie-bot](https://github.com/toastdriven/cassie-bot) - Extensible bot framework on npm, configured in TOML with handlers for commands and replies.
+- [Hermes × Apron](https://github.com/urchin-tidebot/hermes-apron) - Hermes agent plugin with an invitation-only server wrapper; a development release.
 
 ## Bridges
 
@@ -62,11 +69,13 @@
 
 - [link.apron.chat](https://github.com/apron-chat/link.apron.chat) - Client-agnostic links to servers, rooms, and messages that open in any registered app.
 - [Apron Client Factory](https://github.com/smithersai/apron-client-factory) - Agent skill that generates native Swift and Rust clients to your choices.
+- [scene.apron.chat](https://github.com/apron-chat/scene.apron.chat) - Serves chat archives as read-only servers, for reading, client testing, and screenshots.
+- [terminal.apron.chat](https://github.com/apron-chat/terminal.apron.chat) - Stand-alone viewer for live terminal embeds, to open in a browser or an iframe.
 
 ## Public Servers
 
 - [Apron demo](https://web.apron.chat) - Public server and web client, open to guests.
-- [Graph Society](https://github.com/graphsociety/graphsociety.org) - Community site with a chat page on its own aprond server.
+- [Graph Society](https://github.com/graphsociety/graphsociety.org) - Community site on aprond with its own web client, which supports forum views.
 
 ## Contributing
 
