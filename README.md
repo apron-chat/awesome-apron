@@ -75,7 +75,7 @@
 
 ## Public Servers
 
-- [Apron Public Demo](https://web.apron.chat/#server=wss://server.apron.chat/): [`wss://server.apron.chat`](https://link.apron.chat/#server=wss://server.apron.chat/) ([repo](https://github.com/apron-chat/apron-server-cloudflare)) - The public demo server (open to guests, passkey sign-in).
+- [Apron Public Demo](https://web.apron.chat/#server=wss://server.apron.chat): [`wss://server.apron.chat`](https://link.apron.chat/#server=wss://server.apron.chat) ([repo](https://github.com/apron-chat/apron-server-cloudflare)) - The public demo server (open to guests, passkey sign-in).
 - [Graph Society](https://graphsociety.org/chat/): [`wss://graphsociety.org/ws`](https://link.apron.chat/#server=wss://graphsociety.org/ws) ([repo](https://github.com/graphsociety/graphsociety.org)) - Community site with its own Apron web client (forum views).
 
 ## Contributing
