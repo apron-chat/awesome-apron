@@ -29,7 +29,7 @@
 
 - [aprond](https://github.com/apron-chat/apron-server-go) - Reference server in Go with every capability, as a single binary on SQLite.
 - [Apron on Cloudflare Workers](https://github.com/apron-chat/apron-server-cloudflare) - Whole chat in one SQLite Durable Object, sized to fit the Workers plan budgets.
-- [Minimal Go server](https://github.com/apron-chat/apron-server-go/tree/main/examples/minimal) - Under 200 lines on the `apron/server` package, for gateways that keep their own state.
+- [(Example) Minimal Go server](https://github.com/apron-chat/apron-server-go/tree/main/examples/minimal) - Under 200 lines on the `apron/server` package, for gateways that keep their own state.
 - [Minimal Python server](https://github.com/shazow/apron/tree/main/servers/python-minimal) - Single file, for trusted clients.
 - [Minimal Bun server](https://github.com/shazow/apron/blob/main/servers/js-minimal/apron-server.js) - Single file with one room and in-memory history, and no dependencies.
 - [Gingersnaps](https://github.com/countessellis/gingersnaps) - Rust server in the spirit of BBSs, newsgroups, and forums (WIP).
@@ -41,7 +41,7 @@
 ## Clients
 
 - [Apron Web](https://github.com/apron-chat/apron-web) - Reference Apron client built with SvelteKit.
-- [aproncli](https://github.com/apron-chat/apron-server-go/tree/main/examples/aproncli) - Command-line client that posts, follows history, and exports rooms as an archive.
+- [(Example) aproncli](https://github.com/apron-chat/apron-server-go/tree/main/examples/aproncli) - Command-line client that posts, follows history, and exports rooms as an archive.
 - [SideTable](https://github.com/vrypan/SideTable) - Native macOS client with threads, Markdown, inline images, and file sharing.
 - [Ladle](https://github.com/iammatthias/ladle) - Native iOS client in SwiftUI for several servers at once, with a reusable `ApronKit` package.
 - [stupid social](https://github.com/stephancill/stupid-social) - iOS inbox that brings Apron chats together with Telegram, Bluesky, and other networks.
@@ -51,16 +51,16 @@
 ## Bots
 
 - [apron-pr-bot](https://github.com/apron-chat/apron-pr-bot) - GitHub Action that announces merged pull requests in a room and reacts once they deploy.
-- [Assistant](https://github.com/apron-chat/apron-server-go/tree/main/examples/assistant) - Answers its mentions by streaming a reply from a command, such as a local model.
+- [(Example) Assistant](https://github.com/apron-chat/apron-server-go/tree/main/examples/assistant) - Answers its mentions by streaming a reply from a command, such as a local model.
 - [Publicist Bot](https://github.com/apron-chat/apron-pub-bot) - Publishes messages picked by reaction as an RSS feed, and posts other feeds into rooms.
 - [cassie-bot](https://github.com/toastdriven/cassie-bot) - Extensible bot framework on npm, configured in TOML with handlers for commands and replies.
 - [Hermes × Apron](https://github.com/urchin-tidebot/hermes-apron) - Hermes agent plugin with an invitation-only server wrapper (WIP).
 
 ## Bridges
 
-- [IRC bridge](https://github.com/apron-chat/apron-server-go/tree/main/examples/irc-bridge) - Links a room and an IRC channel both ways, with IRCv3 account tags.
-- [Slack bridge](https://github.com/apron-chat/apron-server-go/tree/main/examples/slack-bridge) - Links a room and a Slack channel both ways, with each person as themselves on both sides.
-- [Webhook bridge](https://github.com/apron-chat/apron-server-go/tree/main/examples/webhook-bridge) - Links a room to any service that sends and receives signed JSON webhooks.
+- [(Example) IRC bridge](https://github.com/apron-chat/apron-server-go/tree/main/examples/irc-bridge) - Links a room and an IRC channel both ways, with IRCv3 account tags.
+- [(Example) Slack bridge](https://github.com/apron-chat/apron-server-go/tree/main/examples/slack-bridge) - Links a room and a Slack channel both ways, with each person as themselves on both sides.
+- [(Example) Webhook bridge](https://github.com/apron-chat/apron-server-go/tree/main/examples/webhook-bridge) - Links a room to any service that sends and receives signed JSON webhooks.
 
 ## Libraries
 
