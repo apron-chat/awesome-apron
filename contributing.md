@@ -19,10 +19,10 @@ This list is a curation, not a directory. Add what you would recommend to someon
   - [owner/repo](https://github.com/owner/repo) - The project's own description (feature, feature, feature).
   ```
 
-- List a public server by its name, then link it three ways: its address through link.apron.chat, any custom frontend, and its source, leaving out what doesn't exist:
+- List a public server by its name, linked to its frontend if it has one, then its address in code formatting, linked through link.apron.chat, then its source if available:
 
   ```md
-  - Server Name: [wss://chat.example](https://link.apron.chat/#server=wss://chat.example/) ([frontend](https://chat.example/)) ([repo](https://github.com/owner/repo)) - Description (feature, feature).
+  - [Server Name](https://chat.example/): [`wss://chat.example`](https://link.apron.chat/#server=wss://chat.example/) ([repo](https://github.com/owner/repo)) - Description (feature, feature).
   ```
 
 - Title a repository by its `owner/repo`, and a file or folder inside one by `owner/repo/path`, leaving out `tree/main` or `blob/main`. Something that isn't a repository keeps its own name.
