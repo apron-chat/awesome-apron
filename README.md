@@ -29,7 +29,6 @@
 
 - [aprond](https://github.com/apron-chat/apron-server-go) - Reference server in Go with every capability, as a single binary on SQLite.
 - [Apron on Cloudflare Workers](https://github.com/apron-chat/apron-server-cloudflare) - Whole chat in one SQLite Durable Object, sized to fit the Workers plan budgets.
-- [(Example) Minimal Go server](https://github.com/apron-chat/apron-server-go/tree/main/examples/minimal) - Under 200 lines on the `apron/server` package, for gateways that keep their own state.
 - [Minimal Python server](https://github.com/shazow/apron/tree/main/servers/python-minimal) - Single file, for trusted clients.
 - [Minimal Bun server](https://github.com/shazow/apron/blob/main/servers/js-minimal/apron-server.js) - Single file with one room and in-memory history, and no dependencies.
 - [Gingersnaps](https://github.com/countessellis/gingersnaps) - Rust server in the spirit of BBSs, newsgroups, and forums (WIP).
@@ -37,24 +36,25 @@
 - [iammatthias/apron-server-rust](https://github.com/iammatthias/apron-server-rust) - Rust server that follows the Cloudflare server's behavior, with no async runtime.
 - [jerlendds/apron-server-rust](https://github.com/jerlendds/apron-server-rust) - Rust server aiming at every capability, with its state in Turso (WIP).
 - [Space Galley](https://github.com/gunboatsss/space-galley) - Server with its state in SpacetimeDB and a Svelte web client, running on Bun or Cloudflare Workers.
+- [(Example) Minimal Go server](https://github.com/apron-chat/apron-server-go/tree/main/examples/minimal) - Under 200 lines on the `apron/server` package, for gateways that keep their own state.
 
 ## Clients
 
 - [Apron Web](https://github.com/apron-chat/apron-web) - Reference Apron client built with SvelteKit.
-- [(Example) aproncli](https://github.com/apron-chat/apron-server-go/tree/main/examples/aproncli) - Command-line client that posts, follows history, and exports rooms as an archive.
 - [SideTable](https://github.com/vrypan/SideTable) - Native macOS client with threads, Markdown, inline images, and file sharing.
 - [Ladle](https://github.com/iammatthias/ladle) - Native iOS client in SwiftUI for several servers at once, with a reusable `ApronKit` package.
 - [stupid social](https://github.com/stephancill/stupid-social) - iOS inbox that brings Apron chats together with Telegram, Bluesky, and other networks.
 - [whisk](https://github.com/stevedylandev/whisk) - Terminal client in Go that stays connected to several servers at once (WIP).
 - [Apron Client Factory](https://github.com/smithersai/apron-client-factory) - Agent skill that builds a native macOS client in Swift or Rust to your specification.
+- [(Example) aproncli](https://github.com/apron-chat/apron-server-go/tree/main/examples/aproncli) - Command-line client that posts, follows history, and exports rooms as an archive.
 
 ## Bots
 
 - [apron-pr-bot](https://github.com/apron-chat/apron-pr-bot) - GitHub Action that announces merged pull requests in a room and reacts once they deploy.
-- [(Example) Assistant](https://github.com/apron-chat/apron-server-go/tree/main/examples/assistant) - Answers its mentions by streaming a reply from a command, such as a local model.
 - [Publicist Bot](https://github.com/apron-chat/apron-pub-bot) - Publishes messages picked by reaction as an RSS feed, and posts other feeds into rooms.
 - [cassie-bot](https://github.com/toastdriven/cassie-bot) - Extensible bot framework on npm, configured in TOML with handlers for commands and replies.
 - [Hermes × Apron](https://github.com/urchin-tidebot/hermes-apron) - Hermes agent plugin with an invitation-only server wrapper (WIP).
+- [(Example) Assistant](https://github.com/apron-chat/apron-server-go/tree/main/examples/assistant) - Answers its mentions by streaming a reply from a command, such as a local model.
 
 ## Bridges
 
