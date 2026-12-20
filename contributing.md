@@ -19,7 +19,7 @@ This list is a curation, not a directory. Add what you would recommend to someon
   - [Name](https://link) - The project's own description (feature, feature, feature).
   ```
 
-- For a project outside the apron-chat organization, use its own description, from its GitHub About line or the opening line of its README, with as little editing as possible. Leave out the project's name if the description repeats it.
+- For a project outside the apron-chat organization, use its own description, from its GitHub About line or the opening line of its README, with as little editing as possible. Leave out the project's name if the description repeats it. If it has no meaningful description, write a short, plain one.
 - After the description, list its main features in parentheses, in a few words each, taken from its README.
 - Mark a project `WIP`, as the first item in the parentheses, only when this list's maintainers know it's incomplete.
 - An example from another project's repository goes last in its section, as `- (Example) [Name](https://link) - Description.`
