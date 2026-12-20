@@ -40,7 +40,7 @@
 
 ## Clients
 
-- [Apron Web](https://github.com/apron-chat/apron-web) - SvelteKit web client that any static host can serve.
+- [Apron Web](https://github.com/apron-chat/apron-web) - Reference Apron client built with SvelteKit.
 - [aproncli](https://github.com/apron-chat/apron-server-go/tree/main/examples/aproncli) - Command-line client that posts, follows history, and exports rooms as an archive.
 - [SideTable](https://github.com/vrypan/SideTable) - Native macOS client with threads, Markdown, inline images, and file sharing.
 - [Ladle](https://github.com/iammatthias/ladle) - Native iOS client in SwiftUI for several servers at once, with a reusable `ApronKit` package.
@@ -53,7 +53,7 @@
 - [Assistant](https://github.com/apron-chat/apron-server-go/tree/main/examples/assistant) - Answers its mentions by streaming a reply from a command, such as a local model.
 - [Publicist Bot](https://github.com/apron-chat/apron-pub-bot) - Publishes messages picked by reaction as an RSS feed, and posts other feeds into rooms.
 - [cassie-bot](https://github.com/toastdriven/cassie-bot) - Extensible bot framework on npm, configured in TOML with handlers for commands and replies.
-- [Hermes × Apron](https://github.com/urchin-tidebot/hermes-apron) - Hermes agent plugin with an invitation-only server wrapper; a development release.
+- [Hermes × Apron](https://github.com/urchin-tidebot/hermes-apron) - Hermes agent plugin with an invitation-only server wrapper (WIP).
 
 ## Bridges
 
