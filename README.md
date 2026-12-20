@@ -29,14 +29,14 @@
 
 - [apron-chat/apron-server-go](https://github.com/apron-chat/apron-server-go) - Reference server in Go (every capability, single binary, SQLite, serves a web client, automatic TLS, trusted federation).
 - [apron-chat/apron-server-cloudflare](https://github.com/apron-chat/apron-server-cloudflare) - Server that runs the public demo on Cloudflare Workers (one SQLite Durable Object, passkeys, private rooms, uploads to R2, live terminals, fits the Workers plan budgets).
-- [shazow/apron/servers/python-minimal](https://github.com/shazow/apron/tree/main/servers/python-minimal) - Single-file server for trusted clients (one room, guest sign-in, in-memory history).
-- [shazow/apron/servers/js-minimal/apron-server.js](https://github.com/shazow/apron/blob/main/servers/js-minimal/apron-server.js) - Single-file server for Bun (one room, guest sign-in, in-memory history, no dependencies).
 - [countessellis/gingersnaps](https://github.com/countessellis/gingersnaps) - An Apron compatible system in the spirit of BBSs, newsgroups, and forums (guest and token sign-in, history, edits).
 - [vrypan/apron-server-turnkey](https://github.com/vrypan/apron-server-turnkey) - Run an Apron chat on macOS or Linux with one executable (bundles aprond and Apron Web, SQLite, automatic HTTPS).
 - [iammatthias/apron-server-rust](https://github.com/iammatthias/apron-server-rust) - An unofficial Rust server for Apron, a small, open chat protocol over WebSockets (one binary, no async runtime, follows the Cloudflare server).
 - [jerlendds/apron-server-rust](https://github.com/jerlendds/apron-server-rust) - A single Rust binary that implements every capability of Apron protocol v11 (Turso storage, serves a web client, automatic TLS).
 - [gunboatsss/space-galley](https://github.com/gunboatsss/space-galley) - A small, self-hosted Apron chat server backed by SpacetimeDB (Svelte web client, threads, private rooms, uploads, admin panel, Bun or Cloudflare Workers).
 - (Example) [apron-chat/apron-server-go/examples/minimal](https://github.com/apron-chat/apron-server-go/tree/main/examples/minimal) - Whole server on the `apron/server` package, for gateways that keep their own state (under 200 lines, commands, echo bot).
+- (Example) [shazow/apron/servers/python-minimal](https://github.com/shazow/apron/tree/main/servers/python-minimal) - Single-file server for trusted clients (one room, guest sign-in, in-memory history).
+- (Example) [shazow/apron/servers/js-minimal/apron-server.js](https://github.com/shazow/apron/blob/main/servers/js-minimal/apron-server.js) - Single-file server for Bun (one room, guest sign-in, in-memory history, no dependencies).
 
 ## Clients
 
