@@ -14,6 +14,7 @@
 - [Bots](#bots)
 - [Bridges](#bridges)
 - [Libraries](#libraries)
+- [Tools](#tools)
 - [Public Servers](#public-servers)
 
 ## Specification
@@ -31,11 +32,16 @@
 - [Minimal Go server](https://github.com/apron-chat/apron-server-go/tree/main/examples/minimal) - Under 200 lines on the `apron/server` package, for gateways that keep their own state.
 - [Minimal Python server](https://github.com/shazow/apron/tree/main/servers/python-minimal) - Single file, for trusted clients.
 - [Minimal Bun server](https://github.com/shazow/apron/blob/main/servers/js-minimal/apron-server.js) - Single file with one room and in-memory history, and no dependencies.
+- [Gingersnaps](https://github.com/countessellis/gingersnaps) - Rust server in the spirit of BBSs, newsgroups, and forums, with history and edits so far.
 
 ## Clients
 
 - [Apron Web](https://github.com/apron-chat/apron-web) - SvelteKit web client that any static host can serve.
 - [aproncli](https://github.com/apron-chat/apron-server-go/tree/main/examples/aproncli) - Command-line client that posts, follows history, and exports rooms as an archive.
+- [SideTable](https://github.com/vrypan/SideTable) - Native macOS client with threads, Markdown, inline images, and file sharing.
+- [Ladle](https://github.com/iammatthias/ladle) - Native iOS client in SwiftUI for several servers at once, with a reusable `ApronKit` package.
+- [stupid social](https://github.com/stephancill/stupid-social) - iOS inbox that brings Apron chats together with Telegram, Bluesky, and other networks.
+- [whisk](https://github.com/stevedylandev/whisk) - Terminal client in Go that stays connected to several servers at once.
 
 ## Bots
 
@@ -52,9 +58,15 @@
 
 - [apron-server-go/apron](https://github.com/apron-chat/apron-server-go/tree/main/apron) - Go packages for frames, a server engine, bots, network clients, archives, and conformance tests.
 
+## Tools
+
+- [link.apron.chat](https://github.com/apron-chat/link.apron.chat) - Client-agnostic links to servers, rooms, and messages that open in any registered app.
+- [Apron Client Factory](https://github.com/smithersai/apron-client-factory) - Agent skill that generates native Swift and Rust clients to your choices.
+
 ## Public Servers
 
 - [Apron demo](https://web.apron.chat) - Public server and web client, open to guests.
+- [Graph Society](https://github.com/graphsociety/graphsociety.org) - Community site with a chat page on its own aprond server.
 
 ## Contributing
 
