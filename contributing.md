@@ -19,7 +19,13 @@ This list is a curation, not a directory. Add what you would recommend to someon
   - [owner/repo](https://github.com/owner/repo) - The project's own description (feature, feature, feature).
   ```
 
-- Title a repository by its `owner/repo`, and a file or folder inside one by `owner/repo/path`, leaving out `tree/main` or `blob/main`. Something that isn't a repository, like a public server, keeps its own name.
+- List a public server by its name, then link it three ways: its address through link.apron.chat, any custom frontend, and its source, leaving out what doesn't exist:
+
+  ```md
+  - Server Name: [wss://chat.example](https://link.apron.chat/#server=wss://chat.example/) ([frontend](https://chat.example/)) ([repo](https://github.com/owner/repo)) - Description (feature, feature).
+  ```
+
+- Title a repository by its `owner/repo`, and a file or folder inside one by `owner/repo/path`, leaving out `tree/main` or `blob/main`. Something that isn't a repository keeps its own name.
 - For a project outside the apron-chat organization and shazow/apron, use its own description, from its GitHub About line or the opening line of its README, with as little editing as possible. Leave out the project's name if the description repeats it. If it has no meaningful description, write a short, plain one.
 - After the description, list its main features in parentheses, in a few words each, taken from its README or its maintainers.
 - Mark a project `WIP`, as the first item in the parentheses, only when this list's maintainers know it's incomplete.

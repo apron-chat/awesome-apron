@@ -75,7 +75,7 @@
 
 ## Public Servers
 
-- [Apron demo](https://web.apron.chat) - Public server and web client (open to guests, passkey sign-in).
+- Apron Public Demo: [wss://server.apron.chat](https://link.apron.chat/#server=wss://server.apron.chat/) ([frontend](https://web.apron.chat/#server=wss://server.apron.chat/)) ([repo](https://github.com/apron-chat/apron-server-cloudflare)) - The public demo server (open to guests, passkey sign-in).
 - [graphsociety/graphsociety.org](https://github.com/graphsociety/graphsociety.org) - Community site with its own Apron web client (forum views).
 
 ## Contributing
