@@ -2,9 +2,7 @@
 
 <a href="https://apron.chat"><img src="https://raw.githubusercontent.com/shazow/apron/main/art/apron-logo.svg" align="right" width="120" alt="Apron logo"></a>
 
-> Small, open chat protocol over WebSockets for self-hosted group chat.
-
-[Apron](https://apron.chat) keeps the server authoritative and every frame self-contained JSON, so a basic server takes an afternoon and a bot takes a few lines. Any Apron client works with any Apron server.
+Projects using the [Apron Chat Protocol](https://apron.chat):
 
 ## Contents
 
