@@ -56,7 +56,7 @@
 - [toastdriven/cassie-bot](https://github.com/toastdriven/cassie-bot) - A flexible/extensible chat bot that speaks the Apron protocol (npm package, TOML config, custom handlers).
 - [urchin-tidebot/hermes-apron](https://github.com/urchin-tidebot/hermes-apron) - Native Apron Chat integration for Hermes, with LAN-only deployment and closed passkey enrollment (WIP, invitation-only server wrapper, replies, threads).
 - [stephancill/chat-agent](https://github.com/stephancill/chat-agent) - An Apron chat bot you `@mention` with a question (web search, threaded replies with sources, Cloudflare Workers, webhooks with no idle connection).
-- [artlu99/pi-chatterbox](https://github.com/artlu99/pi-chatterbox) - A personal agent that lives in your Discord, Apron, Telegram or Slack (runs on your machine, long-term memory, crash-safe replies, voice messages, editable persona).
+- [artlu99/pi-chatterbox](https://github.com/artlu99/pi-chatterbox) - A personal agent that lives in your Discord, Apron, Telegram or Slack (runs on your machine, long-term memory, crash-safe replies, voice replies, editable persona).
 - (Example) [apron-chat/apron-server-go/examples/assistant](https://github.com/apron-chat/apron-server-go/tree/main/examples/assistant) - Bot that answers its mentions with a command, such as a local model (streamed replies, room history).
 
 ## Bridges
@@ -74,7 +74,7 @@
 - [apron-chat/link.apron.chat](https://github.com/apron-chat/link.apron.chat) - Client-agnostic links to servers, rooms, messages, and users (opens any registered app, static, QR codes, llms.txt for agents).
 - [apron-chat/scene.apron.chat](https://github.com/apron-chat/scene.apron.chat) - Serves chat archives as read-only servers (client testing, reproducible screenshots).
 - [apron-chat/terminal.apron.chat](https://github.com/apron-chat/terminal.apron.chat) - Stand-alone viewer for live terminal embeds (any browser, embeddable in an iframe).
-- [sdougbrown/whinny](https://github.com/sdougbrown/whinny) - Connects agents to Apron and Slack (wakes agents on chat events, watches, resumable sessions, rate-limited posting).
+- [sdougbrown/whinny](https://github.com/sdougbrown/whinny) - Connects agents to Apron and Slack (wakes agents on chat events, keyword watches, resumable sessions, rate-limited posting).
 
 ## Public Servers
 
